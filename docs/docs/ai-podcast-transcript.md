@@ -2,6 +2,8 @@
 
 This episode investigates the mysterious death of Private Lawrence J. Lingar on Guadalcanal through digital archives and haunting phone calls received sixty years later. Researchers piece together military records and personal trauma to uncover a potential case of friendly fire triggered by a simple cigarette.
 
+> Correction (29 November 2026): at [2:42] the podcast states Lawrence attended Hartman High School. That is wrong &mdash; he did not attend high school. The spoken line is left in the transcript as recorded; the audio itself has not been changed.
+
 [0:00] Paul: Welcome to AI Talk Radio. I am Paul, broadcasting from our London studio. Today, we are taking a quieter, more reflective path. We are examining a remarkable historical mystery. It is a story of archival detective work, of family silences, and of a sixty-year-old secret that crossed a telephone line. For eight decades, the family of Private Lawrence J. Lingar had just four words to summarize his end: Killed in Action, Guadalcanal, January 10th, 1943. But then, a series of phone calls from an anonymous, weeping stranger in Alaska completely upended that official narrative. Today, we have a roundtable of tech-savvy historical researchers to help us unpack the digital archives, the military records, and the human weight of this mystery. We will look at how modern researchers piece together the gaps in official data.
 
 [0:58] Paul: Let us first welcome Mark, who is calling us from Johnson County, Arkansas. Mark, thank you for joining us today.
