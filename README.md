@@ -115,3 +115,9 @@ Private Lawrence J. Lingar was an Arkansas soldier who served with the 27th Infa
 But "Killed in Action" is a status, not a biography.
 
 This project exists to recover everything that can still responsibly be known about the man behind those words.
+
+## Memorial website
+
+A memorial website for Pvt. Lawrence J. Lingar is published with GitHub Pages at [https://daniel-lingar.github.io/lawrence-j-lingar-archive/](https://daniel-lingar.github.io/lawrence-j-lingar-archive/).
+
+The site is compiled by Daniel Bret Lingar, great-nephew of Pvt. Lawrence J. Lingar. The pages are in [`docs/`](docs/), for GitHub Pages from the `main` branch, `/docs` folder.
