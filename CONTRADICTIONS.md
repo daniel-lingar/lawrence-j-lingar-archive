@@ -27,3 +27,6 @@ Narrative drafts contain approximately fifty years, sixty years, the 1990s, and 
 
 ### Cause/circumstance of death
 The official KIA record, documented operational friendly-fire material, and the later cigarette/Alaska oral account are separate evidentiary lines. No causal connection should be stated as established without supporting evidence.
+
+### Hugh Garrett Lingar Sr. birth year
+The WWI draft-card index gives February 15, 1890. The signed WWII draft card (D.S.S. Form 1, registered April 27, 1942) gives February 15, 1891, age 51 — the age matches the 1891 date. The 1891 side now has the primary document; the conflict stays open until a third record (death certificate, census, or headstone) weighs in.
