@@ -20,7 +20,7 @@ These are related effects-case records, not automatically independent corroborat
 
 ## Company E locator correction
 
-Two distinct duplicate December/January Company E report-book sequences occur in NAID 435199454, Reel 1598, Part 1 of 5:
+Company E and Company F report-book sequences occur (corrected Dec. 27, 2026) in NAID 435199454, Reel 1598, Part 1 of 5:
 
 - December covers: frames 00076 and 00926.
 - January covers: frames 00093 and 00943.
@@ -53,3 +53,8 @@ The November Company B frame 529 belongs to the November 1942 report book, not J
 - IDPF p.25 handwritten Jan. 11-to-10 correction; p.6 retains Jan. 11. Jan. 10 event, Jan. 11 reporting.
 - Regimental register surname "Linger", ASN best reading 37105310, alternative 37105510.
 - Induction Feb. 18/19, 1942 variants preserved; payrolls repeatedly Feb. 19.
+
+
+## Correction Dec. 27, 2026 — Company F
+
+Frames 00926/00943 in NAID 435199454 are Company F covers, not duplicate Company E. Company E negative search: frames 76–92 and 93–110 only. Earlier duplicate-sequence statements in this file are superseded.

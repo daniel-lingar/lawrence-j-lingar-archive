@@ -22,3 +22,8 @@ Master index of evidence used by the Lawrence J. Lingar Archive.
 - [COEF] NARA RG 64 NAID 435199454 Company E frames 76/93, Company F frames 926/943.
 - [ROSTER] NARA RG 64 NAID 375779277 Roll 1538 frames 1016,1035,1056,1068,1082,1094,1096,1100,1105,1110.
 - [REG] NARA RG 407 NAID 403844041 Box 8113 Folder 1, 325-INF(27)-0.3, frames 221-259.
+
+
+## Correction Dec. 27, 2026 — Company F
+
+Frames 00926/00943 in NAID 435199454 are Company F covers, not duplicate Company E. Company E negative search: frames 76–92 and 93–110 only. Earlier duplicate-sequence statements in this file are superseded.

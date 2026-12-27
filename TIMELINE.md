@@ -14,3 +14,12 @@ This timeline is provisional. Entries should carry evidence classifications and 
 ## Rule
 
 Do not resolve conflicting dates in this timeline until the underlying records are compared and documented in CONTRADICTIONS.md.
+
+
+## Correction Dec. 27, 2026 — Company F
+
+Frames 00926/00943 in NAID 435199454 are Company F covers, not duplicate Company E. Company E negative search: frames 76–92 and 93–110 only. Earlier duplicate-sequence statements in this file are superseded.
+
+- Aug. 31, 1942 Company B roster, Schofield Barracks.
+- Dec. 30, 1942 arrival Guadalcanal USAT Willard A. Holbrook.
+- Jan. 10, 1943 killed by shrapnel 11:30 p.m.; Jan. 11 reporting.

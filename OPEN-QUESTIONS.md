@@ -16,3 +16,8 @@
 14. What CCC records survive for Lawrence?
 15. What Arkansas newspapers, church, school, mining, cemetery, or local records document his civilian life?
 16. Can the battlefield burial chronology and anomalous dates in the IDPF be fully reconstructed?
+
+
+## Correction Dec. 27, 2026 — Company F
+
+Frames 00926/00943 in NAID 435199454 are Company F covers, not duplicate Company E. Company E negative search: frames 76–92 and 93–110 only. Earlier duplicate-sequence statements in this file are superseded.

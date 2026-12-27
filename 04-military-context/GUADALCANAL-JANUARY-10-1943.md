@@ -59,7 +59,7 @@ These are not automatically two independent confirmations. They share the same c
 
 ### Company E morning-report search
 
-The original Company E, 27th Infantry scans in NAID 435199454 were inspected across both duplicate sequences located in Reel 1598, Part 1 of 5:
+The original Company E, 27th Infantry scans in NAID 435199454 were inspected in Reel 1598, Part 1 of 5 (Company F correction Dec. 27, 2026):
 
 - December 1942: viewer images **76–92** and **926–941**.
 - January 1943: viewer images **93–110** and **943–961**.
@@ -74,7 +74,7 @@ Two genuine Company E December/January cover sequences occur in the same NARA fi
 - December cover: frame **00076** and another distinct December cover at frame **00926**.
 - January cover: frame **00093** and another distinct January cover at frame **00943**.
 
-Both pairs visibly identify Company E, 27th Infantry, and the relevant month. The archive preserves the duplicate-sequence finding rather than silently selecting one locator. The negative-search statement covers both sequences.
+Frames 76/93 identify Company E; frames 926/943 identify Company F (script F), corrected Dec. 27, 2026. The negative-search statement covers both sequences.
 
 ## Casualty-date reconciliation
 
@@ -101,3 +101,8 @@ The Army campaign history supplies unit-level context for the January 10 Gallopi
 ## Research status
 
 The archive is publication-ready for the verified Company B morning-report discovery, corrected chronology, Company E provenance limitation, and unresolved questions. It should not describe Company E as a proven clerical error or friendly fire as established fact.
+
+
+## Correction Dec. 27, 2026 — Company F
+
+Frames 00926/00943 in NAID 435199454 are Company F covers, not duplicate Company E. Company E negative search: frames 76–92 and 93–110 only. Earlier duplicate-sequence statements in this file are superseded.

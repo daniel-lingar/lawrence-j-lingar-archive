@@ -24,3 +24,8 @@ This matrix separates individual evidence, unit context, testimony, inference, a
 3. A missing entry in a bounded search is not proof that the person was never in the unit.
 4. Repeated information within one administrative case is not automatically independent corroboration.
 5. Transcriptions preserve uncertainty where handwriting or abbreviations are unclear.
+
+
+## Correction Dec. 27, 2026 — Company F
+
+Frames 00926/00943 in NAID 435199454 are Company F covers, not duplicate Company E. Company E negative search: frames 76–92 and 93–110 only. Earlier duplicate-sequence statements in this file are superseded.
