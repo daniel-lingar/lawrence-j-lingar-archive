@@ -2,14 +2,15 @@
 
 Master index of evidence used by the Lawrence J. Lingar Archive.
 
-| ID | Source | Class | Status | Notes |
+| ID | Source | Class | Status | Exact citation / notes |
 |---|---|---|---|---|
-| GOV-IDPF-001 | Lawrence J. Lingar Individual Deceased Personnel File | Primary government record | Acquired | Preserve original scan unchanged |
+| GOV-IDPF-001 | Lawrence J. Lingar Individual Deceased Personnel File | Primary government record | Acquired | 49-page original PDF preserved at `docs/originals/IDPF_Lawrence_J_Lingar_37105310_NARA.pdf`; Company B references pp. 3, 25, 27; effects Company E pp. 35, 39; Report of Death pp. 31–32 |
+| GOV-MR-B-001 | Company B morning reports, RG 64 | Primary government record | Verified / public | NARA NAID 435196573, Reel 1597, Part 3 of 5. Image 558/frame 02558, printed p. 6: “Pvt Lingar killed in action.” Image 565/frame 02565, printed p. 16: “Pvt Lingar killed by shrapnel at 11:30 pm.” |
+| GOV-MR-B-002 | Company B June 1942 morning reports | Primary government record | Verified / public | NAID 435196573, image 433/frame 02433 cover; image 439/frame 02439 p. 5; image 444/frame 02444 p. 10; image 445/frame 02445 p. 11 |
+| GOV-MR-B-003 | Company B November 1942 morning reports | Primary government record | Verified / public | NAID 435196573, image 521/frame 02521 cover; image 529/frame 02529 p. 9. Lingar/Mollett personnel wording partly uncertain |
+| GOV-ROSTER-B-001 | Company B roster | Primary government record | Verified / public | RG 64, NAID 375779277, Roll 1538, frame 1100. Visible: `LINGAR LAWRENCE J`, ASN 37105310, PVT. Exact page date not safely established. [Catalog](https://catalog.archives.gov/id/375779277) · [TIFF](https://catalog.archives.gov/medialz/st-louis/rg-064/85713803_1940-1943/85713803_1940-1943_Roll-1538/85713803_1940-1943_Roll-1538_1100.tif) |
+| GOV-MR-E-001 | Company E morning reports | Primary government record | Bounded visual search | NAID 435199454, Reel 1598, Part 1 of 5. December sequences: frames 00076–00092 and 00926–00941. January sequences: frames 00093–00110 and 00943–00961. No clear Lingar/37105310 match found in inspected pages; not proof of absence in other months. |
+| GOV-EFFECTS-001 | Army Effects Bureau inventory | Primary government record | Acquired | IDPF p. 39, inventory date Apr. 20, 1943, Case 9315, `Co. E, 27th Inf.` |
+| GOV-EFFECTS-002 | Summary Court effects report | Primary government record | Acquired | IDPF p. 35, June 1, 1943, Case 9315, `Co. E, 27th Inf.` Same case; possible administrative repetition |
+| MIL-CMH-001 | Charles R. Anderson, *Guadalcanal: 7 August 1942–21 February 1943* | Military context | Verified / public | CMH Pub. 72–8. Establishes 25th Division and 27th Infantry operational context; does not establish Lawrence's individual location or cause |
 | ORAL-AK-001 | Alaska telephone-call family account | Oral history | Active / unverified | Caller identity and underlying event not independently established |
-| PHOTO-LJL-001 | Lawrence J. Lingar military portrait | Family photograph | Acquired | Original and derivatives must remain separate |
-| RESEARCH-DH-001 | Lingar IDPF Documentary History, Vol. 1 | Research synthesis | Working | Secondary synthesis; not primary evidence |
-
-More sources will be added as files are accessioned into the repository.
-| GOV-DRAFT-001 | Hugh Garrett Lingar Sr. WWII draft registration card (D.S.S. Form 1, Apr 27, 1942) | Primary government record | Acquired | Signed card; birthplace Arthur, Tenn.; DOB Feb 15, 1891 conflicts with WWI index (1890) |
-| GOV-DRAFT-002 | George Kenneth Lingar draft registration card (SSS Form No. 1, Sep 15, 1948) | Primary government record | Acquired | DOB Mar 12, 1929, Clarksville; Army Medical Corps Jul–Dec 1946; coal miner, Geneva Steel Co. |
-| MIL-CMH-001 | Charles R. Anderson, *Guadalcanal: 7 August 1942–21 February 1943*, CMH Pub. 72–8 | Military context | Verified / public source | U.S. Army Center of Military History, 2019. Establishes 25th Division and 27th Infantry operational context on January 10, 1943; does not establish Lawrence’s individual location or cause of death. |

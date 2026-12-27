@@ -2,31 +2,46 @@
 
 This file preserves conflicts rather than silently harmonizing them.
 
-## Active issues
+## Company assignment: Company B versus Company E
 
-### Company assignment
-Working material contains differing references to Company B and Company E. Original records must be compared before a definitive conclusion is entered.
+The contemporary evidence now weighs substantially toward Company B at or near the time of Lawrence's death:
 
-### Date of death
-January 10, 1943 is the principal official date currently used by the archive. At least one working record reference has indicated January 11. Preserve both until the specific documents are reconciled.
+- Company B roster context contains `LINGAR LAWRENCE J`, service number `37105310` (RG 64, NAID 375779277, Roll 1538, frame 1100).
+- Company B morning reports for June 1942, November 1942, and January 1943 contain surname-level personnel entries.
+- The January 1943 Company B report records “Pvt Lingar killed in action” and “Pvt Lingar killed by shrapnel at 11:30 pm.”
+- IDPF forms contain Company B / `USA-B-27th Inf.` references.
 
-### Army entry date
-Working notes contain February 8 and February 18, 1942 variants. Requires source-level verification.
+Company E appears in two later effects documents:
 
-### Burial chronology
-A recorded January 1, 1943 burial date conflicts with Lawrence's later recorded death date and appears chronologically impossible. Preserve the record as written and investigate its origin.
+- IDPF p. 39: Army Effects Bureau inventory, April 20, 1943, Case 9315, `Co. E, 27th Inf.`
+- IDPF p. 35: Summary Court effects report, June 1, 1943, Case 9315, `Co. E, 27th Inf.`
 
-### Names
-Josie, Josephine, Malinda Josephine, and related forms occur in family/documentary material. These may represent normal name variants but should not be silently standardized inside source transcriptions.
+These are related effects-case records, not automatically independent corroboration. The current evidence does not prove a clerical error, a transfer, an attachment, or an actual Company E assignment.
 
-### Home/community
-Hartman and Lamar appear in different narrative materials. Determine what each source actually establishes.
+## Company E locator correction
 
-### Alaska-call chronology
-Narrative drafts contain approximately fifty years, sixty years, the 1990s, and a chronology tied to the death of Lawrence's younger brother. Establish the best-supported timeline without rewriting the oral-history provenance.
+Two distinct duplicate December/January Company E report-book sequences occur in NAID 435199454, Reel 1598, Part 1 of 5:
 
-### Cause/circumstance of death
-The official KIA record, documented operational friendly-fire material, and the later cigarette/Alaska oral account are separate evidentiary lines. No causal connection should be stated as established without supporting evidence.
+- December covers: frames 00076 and 00926.
+- January covers: frames 00093 and 00943.
 
-### Hugh Garrett Lingar Sr. birth year
-The WWI draft-card index gives February 15, 1890. The signed WWII draft card (D.S.S. Form 1, registered April 27, 1942) gives February 15, 1891, age 51 — the age matches the 1891 date. The 1891 side now has the primary document; the conflict stays open until a third record (death certificate, census, or headstone) weighs in.
+Both pairs visibly identify Company E, 27th Infantry, and the relevant month. The December and January negative search therefore covers both sequences, not just frames 926–961.
+
+## Date of death
+
+January 10, 1943 is supported by the IDPF and the Company B Station and Record of Events. The January 11 Company B personnel entry is treated as subsequent administrative reporting, not a second death date.
+
+## Cause and circumstance of death
+
+The Company B report documents death by shrapnel at 11:30 p.m. It does not identify the source of the shrapnel. Friendly fire, enemy fire, and the later cigarette-related family account remain separate hypotheses or testimony, not established explanations.
+
+## November 1942 personnel wording
+
+The November Company B frame 529 belongs to the November 1942 report book, not June. Lingar and Mollett appear in late-November remarks. Possible AWOL-related language remains uncertain; the archive must not state that Lawrence went AWOL or returned to duty as a settled fact without a clearer transcription.
+
+## Other active issues
+
+- January 1, 1943 burial wording conflicts chronologically with the January 10 death date; preserve the form as written.
+- Induction date variants include February 8, 18, and 19, 1942, depending on source.
+- Family accounts of friendly fire and the Alaska caller remain oral history and are not independently verified.
+- Exact place of death remains unresolved.

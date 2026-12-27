@@ -1,40 +1,26 @@
 # Evidence Matrix
 
-## Lawrence J. Lingar Archive
-
-This matrix maps the archive’s principal public claims to the best available evidence. It is a navigation and audit tool, not a replacement for the original documents. Where evidence conflicts or remains incomplete, the conflict is preserved.
+This matrix separates individual evidence, unit context, testimony, inference, and unresolved questions. It is an audit tool, not a replacement for the original documents.
 
 | Claim or question | Classification | Best current source | Exact locator | Current assessment |
 |---|---|---|---|---|
-| Lawrence J. Lingar was born February 2, 1914 | DOCUMENTED FACT | IDPF | IDPF p. 3, Application for Headstone or Marker | Supported by the father’s 1948 signed application; stronger than an uncited family date. |
-| Lawrence was associated with Route 1, Hartman, Arkansas | DOCUMENTED FACT | IDPF; family/background material | IDPF p. 3 and related records | Supported for the address and community association; do not substitute Clarksville or Lamar without explaining the source. |
-| Lawrence served in the U.S. Army under serial number 37105310 | DOCUMENTED FACT | IDPF | Folder and record forms throughout the 49-page file | Strongly established. |
-| Lawrence was recorded as killed in action on January 10, 1943 | DOCUMENTED FACT | IDPF | Report of Death, IDPF pp. 31–32; related forms | Principal official date. A later disinterment document’s January 11 wording remains a recorded contradiction. |
-| Lawrence served with the 27th Infantry, 25th Infantry Division | DOCUMENTED FACT | IDPF and service-related records | IDPF service/unit entries | Strongly established at regiment/division level. |
-| Lawrence was in Company B at the moment of death | UNRESOLVED / DOCUMENTARY LEAD | IDPF | Most unit references in the file | Company B appears repeatedly, but the effects inventory says Company E. Original unit records are needed before resolving. |
-| Lawrence was at Galloping Horse on January 10, 1943 | HISTORICAL CONTEXT, NOT INDIVIDUAL PROOF | CMH Guadalcanal campaign study | January 10 offensive discussion | The 27th Infantry led the assault on Galloping Horse, but the source does not name Lawrence or place him there. |
-| The 27th Infantry’s opening attack involved the 1st and 3rd Battalions | HISTORICAL CONTEXT | CMH Guadalcanal campaign study | January 10 offensive discussion | Established at unit level; does not identify Lawrence’s battalion. |
-| Company E was involved in later fighting between Hills 52 and 53 | HISTORICAL CONTEXT | CMH Guadalcanal campaign study | Discussion of the second day and Company E | Does not resolve Lawrence’s Company B / Company E conflict. |
-| Lawrence’s first recorded grave was Plot A, Row 29, Grave 6 | DOCUMENTED FACT | IDPF | Report of Interment, IDPF p. 25 and related forms | Strongly established as the recorded burial location. |
-| Lawrence was disinterred November 21, 1947 | DOCUMENTED FACT | IDPF | Disinterment Directive, IDPF p. 6 | Strongly established. |
-| His remains were received by Hardwicke Funeral Home on March 11, 1948 | DOCUMENTED FACT | IDPF | Receipt of Remains, IDPF p. 12 | Strongly established. |
-| Lawrence was ultimately buried at Oakland Cemetery, Clarksville | DOCUMENTED FACT | IDPF; cemetery/headstone material | IDPF p. 3 and p. 12 | Strongly established. |
-| His effects included letters, a New Testament, notebook, pocketbook, and paybook | DOCUMENTED FACT | IDPF | Inventory of Effects, IDPF p. 39 | Strongly established; possession by the family today is a separate question. |
-| Hugh Garrett Lingar Sr. asked the Army for Lawrence’s effects as keepsakes | DOCUMENTED FACT | IDPF | Father’s letter, IDPF pp. 37–38 | Directly documented in the surviving correspondence. |
-| Lawrence attended Hartman High School | REFUTED / SOURCE ERROR | 1943 newspaper clipping; Army enlistment index | Research page contradiction table | The newspaper claim is flagged as wrong; the available Army index instead reports grammar-school education. |
-| Lawrence was 26 when killed | REFUTED / SOURCE ERROR | Paragould Soliphone | February 11, 1943 issue | The newspaper’s age is inconsistent with the documented February 2, 1914 birth date; age 28 is supported. |
-| Lawrence’s death involved friendly fire | HYPOTHESIS / UNRESOLVED | Unit-level military context; oral history | No Lawrence-specific casualty record currently establishes this | Broader friendly-fire context does not prove Lawrence was a victim. |
-| An anonymous Alaska caller killed Lawrence over a cigarette | ORAL HISTORY / UNVERIFIED | Family account | Alaska-calls materials and public Family Stories page | Preserves a reported account; caller identity, timing, firsthand chain, and factual accuracy remain unresolved. |
-| Lawrence’s exact place of death can be named | UNRESOLVED | IDPF and unit records | No individual location currently identified | Do not publish Hill 52, Hill 53, Hill 57, Water Hole, or Galloping Horse as fact without a Lawrence-specific source. |
+| Lawrence J. Lingar was born February 2, 1914 | DOCUMENTED FACT | IDPF | p. 3, headstone application | Supported by the father's signed 1948 application |
+| Lawrence served under serial number 37105310 | DOCUMENTED FACT | IDPF; Company B roster | IDPF; NAID 375779277, Roll 1538, frame 1100 | Strongly established |
+| Lawrence was associated with Company B before January 1943 | STRONGLY SUPPORTED | Company B roster and morning reports | NAID 375779277; NAID 435196573, images 439, 444, 529 | Multiple contemporary records; exact early assignment chronology remains partly unclear |
+| Lawrence was recorded by Company B as killed by shrapnel | DOCUMENTED INDIVIDUAL RECORD | Company B morning report | NAID 435196573, image 565 / frame 02565, printed p. 16 | Exact wording: “Pvt Lingar killed by shrapnel at 11:30 pm.” Source of shrapnel unresolved |
+| Lawrence was recorded by Company B as killed in action | DOCUMENTED INDIVIDUAL RECORD | Company B morning report | NAID 435196573, image 558 / frame 02558, printed p. 6 | Exact wording: “Pvt Lingar killed in action.” Administrative entry dated January 11 |
+| Lawrence died January 10, 1943 | DOCUMENTED FACT | IDPF; Company B morning report | IDPF pp. 31–32; NAID 435196573 image 565 | Strongly established |
+| Lawrence was assigned to Company E | UNRESOLVED CONTRADICTION | Effects documents | IDPF pp. 35, 39, Case 9315 | Company E appears in two related effects records; no Company E morning-report match found in inspected Dec–Jan sequence |
+| Company E references are independent corroboration | NOT ESTABLISHED | Effects documents | Case 9315, Apr. 20 and June 1, 1943 | Same case and administrative chain; later document may repeat earlier designation |
+| Company E morning reports contain Lawrence | NO MATCH FOUND IN INSPECTED RANGE | Company E morning reports | NAID 435199454, Dec. images 76–92 and 926–941; Jan. images 93–110 and 943–961 | No clear match found; not proof of absence across uninspected months |
+| Lawrence was at Galloping Horse on January 10 | UNIT CONTEXT, NOT INDIVIDUAL PROOF | CMH campaign study | January 10 offensive discussion | Does not name Lawrence or assign him to a company or hill |
+| Friendly fire caused Lawrence's death | HYPOTHESIS / UNRESOLVED | Unit context and family oral history | No individual casualty record establishes it | Preserve as unresolved |
+| Source of fatal shrapnel | UNRESOLVED | Company B morning report | NAID 435196573, frame 02565 | Record says shrapnel, not its source |
 
 ## Reading rules
 
 1. A source can support one part of a claim without supporting every conclusion drawn from it.
-2. Unit history establishes context, not an individual soldier’s exact actions.
-3. A newspaper error is preserved as evidence of what was printed, not repeated as historical fact.
-4. Oral history establishes that an account was reported or remembered; it does not independently establish the underlying event.
-5. A missing source is not evidence that an event did not happen. It is an unresolved research problem.
-
-## Priority records for future research
-
-The highest-value next records are 27th Infantry regimental after-action reports, battalion and company morning reports for January 1943, casualty and roster material tied to service number 37105310, surviving CCC records, and a documented provenance record for the Alaska telephone account.
+2. Unit history establishes context, not an individual soldier's exact location or actions.
+3. A missing entry in a bounded search is not proof that the person was never in the unit.
+4. Repeated information within one administrative case is not automatically independent corroboration.
+5. Transcriptions preserve uncertainty where handwriting or abbreviations are unclear.
