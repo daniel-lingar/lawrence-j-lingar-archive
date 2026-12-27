@@ -67,20 +67,13 @@ These remain separate evidentiary lines unless evidence is found that legitimate
 
 | Directory | Purpose |
 |---|---|
-| [01-primary-sources](01-primary-sources/) | Government records and other primary documentary evidence |
-| [02-family-history](02-family-history/) | Lawrence's family, Arkansas roots, genealogy, mining and community history |
-| [03-oral-history](03-oral-history/) | Family recollections and the Alaska telephone account |
 | [04-military-context](04-military-context/) | Unit, campaign, battlefield, maps and operational context |
 | [05-working-research](05-working-research/) | Leads, hypotheses, comparisons and unresolved research |
-| [06-documentary-history](06-documentary-history/) | Evidence-based historical reconstruction |
-| [07-visual-archive](07-visual-archive/) | Original, restored and derivative visual material |
-| [08-audio-video](08-audio-video/) | Audio, video and transcripts |
-| [09-writing-and-interpretation](09-writing-and-interpretation/) | Essays, letters, articles and interpretive writing |
-| [10-publication](10-publication/) | Reviewed publication-ready material |
+| [docs](docs/) | Published site: IDPF pages, documents, exhibits, essay, gallery |
 
 ## Core documentary source: the IDPF
 
-A central source is Lawrence J. Lingar's Individual Deceased Personnel File (IDPF). The original scan belongs in `01-primary-sources/idpf/`. Transcriptions, summaries and interpretations must remain distinguishable from the source scan. No transcription replaces the original document.
+A central source is Lawrence J. Lingar's Individual Deceased Personnel File (IDPF). The original scan is at `docs/originals/IDPF_Lawrence_J_Lingar_37105310_NARA.pdf`. Transcriptions, summaries and interpretations must remain distinguishable from the source scan. No transcription replaces the original document.
 
 ## Known contradictions
 
