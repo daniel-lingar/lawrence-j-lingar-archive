@@ -14,3 +14,11 @@ Master index of evidence used by the Lawrence J. Lingar Archive.
 | GOV-EFFECTS-002 | Summary Court effects report | Primary government record | Acquired | IDPF p. 35, June 1, 1943, Case 9315, `Co. E, 27th Inf.` Same case; possible administrative repetition |
 | MIL-CMH-001 | Charles R. Anderson, *Guadalcanal: 7 August 1942–21 February 1943* | Military context | Verified / public | CMH Pub. 72–8. Establishes 25th Division and 27th Infantry operational context; does not establish Lawrence's individual location or cause |
 | ORAL-AK-001 | Alaska telephone-call family account | Oral history | Active / unverified | Caller identity and underlying event not independently established |
+
+
+## Added 2026-12-27
+
+- [MR] NARA RG 64 Company B morning reports NAID 435196573 images 553/558/565.
+- [COEF] NARA RG 64 NAID 435199454 Company E frames 76/93, Company F frames 926/943.
+- [ROSTER] NARA RG 64 NAID 375779277 Roll 1538 frames 1016,1035,1056,1068,1082,1094,1096,1100,1105,1110.
+- [REG] NARA RG 407 NAID 403844041 Box 8113 Folder 1, 325-INF(27)-0.3, frames 221-259.

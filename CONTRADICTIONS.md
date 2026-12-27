@@ -45,3 +45,11 @@ The November Company B frame 529 belongs to the November 1942 report book, not J
 - Induction date variants include February 8, 18, and 19, 1942, depending on source.
 - Family accounts of friendly fire and the Alaska caller remain oral history and are not independently verified.
 - Exact place of death remains unresolved.
+
+
+## Added 2026-12-27
+
+- IDPF p.35: report dated June 1, 1943 cites Special Orders 147 dated June 24, 1943. Both preserved as written.
+- IDPF p.25 handwritten Jan. 11-to-10 correction; p.6 retains Jan. 11. Jan. 10 event, Jan. 11 reporting.
+- Regimental register surname "Linger", ASN best reading 37105310, alternative 37105510.
+- Induction Feb. 18/19, 1942 variants preserved; payrolls repeatedly Feb. 19.
